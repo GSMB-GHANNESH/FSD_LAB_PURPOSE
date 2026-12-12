@@ -1,0 +1,72 @@
+<html>
+<title>User Registration</title>
+<style>
+body{
+font-family:Arial;
+max-width:520px;
+margin:20px auto
+}
+fieldset{
+margin-bottom:14px
+}
+label{
+display:block;
+margin:8px 0 2px
+}
+</style></head>
+<body>
+<h1>User Registration</h1>
+<form action="#" method="post" enctype="multipart/form-data">
+<fieldset>
+<legend>Personal Details</legend>
+<label for="name">Full Name *</label>
+<input type="text" id="name" name="name" required aria-required="true">
+<label for="email">Email *</label>
+<input type="email" id="email" name="email" required aria-required="true">
+<label for="dob">Date of Birth *</label>
+<input type="date" id="dob" name="dob" required aria-required="true">
+<p>Gender *</p>
+<input type="radio" id="male" name="gender" value="male" required aria-required="true">
+<label for="male" style="display:inline">Male</label>
+<input type="radio" id="female" name="gender" value="female">
+<label for="female" style="display:inline">Female</label>
+<input type="radio" id="other" name="gender" value="other">
+<label for="other" style="display:inline">Other</label>
+</fieldset>
+<fieldset>
+<legend>Account</legend>
+<label for="pw">Password * (min 6 characters)</label>
+<input type="password" id="pw" name="pw" minlength="6" required aria-required="true">
+<label for="cpw">Confirm Password *</label>
+<input type="password" id="cpw" name="cpw" minlength="6" required aria-required="true">
+</fieldset>
+<fieldset><legend>Other Details</legend>
+<p>Skills</p>
+<input type="checkbox" id="s1" name="skills" value="html"><label for="s1" style="display:inline">HTML</label>
+<input type="checkbox" id="s2" name="skills" value="css"><label for="s2" style="display:inline">CSS</label>
+<input type="checkbox" id="s3" name="skills" value="js"><label for="s3" style="display:inline">JavaScript</label>
+<label for="country">Country *
+</label>
+<select id="country" name="country" required aria-required="true">
+<option value="">-- Select --</option>
+<option>India</option>
+<option>USA</option>
+<option>UK</option>
+<option>Australia</option>
+</select>
+<label for="photo">Profile Photo</label>
+<input type="file" id="photo" name="photo" accept="image/*">
+</fieldset>
+<button type="submit">Submit</button> <button type="reset">Reset</button>
+</form>
+<script>
+document.querySelector('form').addEventListener('submit',function(e)
+{
+ if(pw.value!==cpw.value)
+{
+e.preventDefault();
+cpw.setCustomValidity('Passwords do not match');
+cpw.reportValidity();}
+ else cpw.setCustomValidity('');});
+</script>
+</body></html>
