@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lab 6C - Grid Gallery</title>
+<style>
+body{
+font-family:Arial;
+margin:20px
+}
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:16px
+}
+figure{
+margin:0;
+border:1px solid #ddd;
+border-radius:8px;
+overflow:hidden
+}
+figure img{
+width:100%;
+display:block
+}
+figcaption{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:8px 12px;
+background:#f3f4f6
+}
+</style>
+</head>
+<body>
+<h1>Photo Gallery</h1>
+<div class="gallery">
+<figure>
+<img src="Images\image2.jpeg" alt="Photo 1">
+<figcaption>
+<span>Photo 1</span>
+<small>Mar 2026</small>
+</figcaption>
+</figure>
+<figure>
+<img src="Images\image3.jpeg" alt="Photo 2">
+<figcaption>
+<span>Photo 2</span>
+<small>Apr 2026</small>
+</figcaption>
+</figure>
+<figure>
+<img src="Images\image4.jpeg" alt="Photo 3">
+<figcaption>
+<span>Photo 3</span>
+<small>May 2026</small>
+</figcaption>
+</figure>
+<figure>
+<img src="Images\image5.jpeg" alt="Photo 4">
+<figcaption>
+<span>Photo 4</span>
+<small>Jun 2026</small>
+</figcaption>
+</figure>
+<figure>
+<img src="Images\image6.jpeg" alt="Photo 5">
+<figcaption>
+<span>Photo 5</span>
+<small>Jul 2026</small>
+</figcaption>
+</figure>
+<figure>
+<img src="Images\image7.jpeg" alt="Photo 6">
+<figcaption>
+<span>Photo 6</span>
+<small>Aug 2026</small>
+</figcaption>
+</figure>
+</div>
+</body>
+</html>
