@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lab 4 - Responsive Navbar
+</title>
+<style>
+body{
+font-family:Arial;
+margin:0
+}
+nav ul{
+list-style:none;
+margin:0;
+padding:0;
+background:#1e3a8a
+}
+nav li{
+display:inline-block
+}
+nav a{
+display:block;
+padding:14px 20px;
+color:#fff;
+text-decoration:none
+}
+nav a:hover{
+background:#3b82f6
+}
+@media (max-width:600px){
+  nav li{display:block}
+  nav a{border-top:1px solid #3b82f6
+}
+}
+</style>
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+<p style="padding:15px">Resize the browser to 600px or narrower to see the menu stack vertically.</p>
+</body>
+</html>
