@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lab 2 - Box Model
+</title>
+<style>
+body{
+font-family:Arial
+}
+.box{
+width:150px;
+height:80px;
+border:4px solid;
+padding:10px;
+margin:10px;
+text-align:center
+}
+.red{
+border-color:crimson
+}
+.green{
+border-color:seagreen
+}
+.blue{
+border-color:royalblue
+}
+.row .box{
+display:inline-block;
+vertical-align:top}         
+.rounded{
+border-radius:20px
+}
+.circle{
+border-radius:50%;
+width:100px;
+height:100px
+}
+.content-box{
+box-sizing:content-box;
+width:200px;
+padding:20px;
+border:5px solid black;
+background:#fde68a
+}
+.border-box{
+box-sizing:border-box;
+width:200px;
+padding:20px;
+border:5px solid black;
+background:#bbf7d0
+}
+.inline-demo span{
+background:#fecaca;
+padding:10px;
+margin:10px;
+width:100px;
+height:50px
+}  
+.block-demo span{
+display:block;
+background:#bfdbfe;
+padding:10px;
+margin:10px;
+width:100px
+}
+.ib-demo span{
+display:inline-block;
+background:#bbf7d0;
+padding:10px;
+margin:10px;
+width:100px;
+height:50px
+}
+</style>
+</head>
+<body>
+<h2>1. Default: block divs stack vertically</h2>
+<div class="box red">Div 1</div>
+<div class="box green">Div 2</div>
+<div class="box blue">Div 3</div>
+<h2>2 &amp; 3. inline-block puts them side by side (padding/margin control spacing)</h2>
+<div class="row">
+<div class="box red">Div 1</div>
+<div class="box green">Div 2</div>
+<div class="box blue">Div 3</div>
+</div>
+<h2>Display comparison</h2>
+<p>inline (width/height ignored):</p>
+<div class="inline-demo"><span>One</span><span>Two</span></div>
+<p>block (full line, width respected):</p>
+<div class="block-demo"><span>One</span><span>Two</span></div>
+<p>inline-block (inline flow + width/height):</p>
+<div class="ib-demo"><span>One</span><span>Two</span></div>
+<h2>4. border-radius</h2>
+<div class="row"><div class="box red rounded">Rounded</div>
+<div class="box green circle">Circle</div></div>
+<h2>5. box-sizing (both set to width:200px)</h2>
+<div class="content-box">content-box: total width = 250px</div><br>
+<div class="border-box">border-box: total width = 200px</div>
+</body>
+</html>
