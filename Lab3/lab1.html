@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+Lab 1 - Selectors
+</title>
+<style>
+p{
+color:#333
+}
+#box{
+background:#fef3c7;
+border:2px solid orange;
+padding:10px
+}
+.special{
+color:white;
+background:teal;
+padding:3px
+}
+a[href*="http"]{
+color:green;
+font-weight:bold
+}
+a:hover{
+color:red;
+text-decoration:underline
+}
+p::first-letter{
+font-size:2em;
+color:purple
+}
+li:nth-child(even){
+background:#eoe7ff
+}
+h2::before{
+content:"\2605";
+color:gold
+}
+</style>
+</head>
+<body>
+<h1>CSS Selectors</h1>
+<h2>Paragraphs</h2>
+<p>First paragraph, coloured by the element selector.</p>
+<p>Second paragraph, hover over the links below.</p>
+<div id="box"> This div has a unique id.</div>
+<h2>Lists</h2>
+<ul>
+<li class="special">Class item 1</li>
+<li>Item 2</li>
+<li class="special">Class item 3</li>
+<li>Item 4</li>
+<li>Item 5</li>
+<li>Item 6</li>
+</ul>
+<h2>Links</h2>
+<a href="https://www.wikipedia.org">External link</a>
+<a href="page.html">Local link (no http)</a>
+</body>
+</html>
