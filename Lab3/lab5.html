@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html>
-<title>Lab 5 - Transitions &amp; Animations</title>
+<head><title>Lab 5 - Transitions &amp; Animations</title>
 <style>
 body{
 font-family:Arial;
@@ -22,13 +22,11 @@ background:#e11d48
 .spinner{
 width:100px;
 height:100px;
-background:linear-gradient(45deg,#f59e0b#ef4444);
+background:linear-gradient(45deg,#f59e0b,#ef4444);
 margin:40px;
 animation:rotate 2s linear infinite
 }
-@keyframes rotate{
-from{
-transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes rotate{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
@@ -36,5 +34,4 @@ transform:rotate(0deg)}to{transform:rotate(360deg)}}
 <button>Hover me</button>
 <h2>2. Infinite rotation</h2>
 <div class="spinner"></div>
-</body>
-</html>
+</body></html>
